@@ -1,0 +1,43 @@
+{
+  "match": {
+    "home_team": "Real Madrid",
+    "away_team": "Barcelona",
+    "league": "La Liga – España",
+    "date": "26/03/2026",
+    "time": "21:00",
+
+    "home_form": 1.15,
+    "away_form": 1.05,
+    "home_advantage": 1.10,
+
+    "injuries_home": 1,
+    "injuries_away": 2,
+
+    "motivation_home": 1.2,
+    "motivation_away": 1.2,
+
+    "h2h_home_wins": 5,
+    "h2h_draws": 3,
+    "h2h_away_wins": 4
+  },
+  "odds": {
+    "home_win": 2.10,
+    "draw": 3.40,
+    "away_win": 3.60,
+
+    "btts_yes": 1.80,
+    "btts_no": 2.00,
+
+    "over_goals": 2.5,
+    "over": 1.85,
+    "under": 1.95,
+
+    "dc_1x": 1.28,
+    "dc_x2": 1.75,
+    "dc_12": 1.35,
+
+    "asian_handicap": -0.5,
+    "ah_home": 2.05,
+    "ah_away": 1.85
+  }
+}
